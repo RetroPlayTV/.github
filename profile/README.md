@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RetroPlayTV/.github/main/profile/assets/banner.png" width="100%" alt="RetroPlayTV — Play the classics. On your TV.">
+  <img src="https://raw.githubusercontent.com/RetroPlayTV/.github/main/brand/banner.png" width="100%" alt="RetroPlayTV — Play the classics. On your TV.">
 </p>
 
 <p align="center">
